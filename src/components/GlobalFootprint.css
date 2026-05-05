@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+/* LEGEND CONTAINER */
+.map-legend {
+  position: absolute;
+  bottom: 20px;
+  left: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ITEM */
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legend-item p {
+  font-size: 12px;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* SUPPLIER BOX */
+.legend-box {
+  width: 14px;
+  height: 14px;
+  background: #4b5563;   /* dark grey like screenshot */
+}
+
+/* FACILITY DOT */
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  background: #d7ff00;   /* neon green */
+  border-radius: 50%;
+  border: 2px solid #1e293b;
+}
+
+/* UPDATE MAP DOT STYLE */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #d7ff00;
+  border-radius: 50%;
+  border: 2px solid #1e293b;
+  position: absolute;
+}
+/* FULL WIDTH */
+.footprint-container {
+  width: 100%;
+  padding: 60px 0;   /* ✅ only top/bottom */
+  background: #fff;
+}
+
+/* HEADER */
+.footprint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* LEFT */
+.left h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.2;
+}
+
+.small-title {
+  font-size: 14px;
+  color: #777;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+}
+
+.right p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* MAP */
+.map-section {
+  margin-top: 60px;
+  position: relative;
+}
+
+.map-section img {
+  width: 100%;
+  opacity: 0.6;
+}
+
+/* DOTS */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #4caf50;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* POSITIONS */
+.usa {
+  top: 45%;
+  left: 18%;
+}
+
+.europe {
+  top: 38%;
+  left: 50%;
+}
+
+.india {
+  top: 58%;
+  left: 70%;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .footprint-container {
+    padding: 40px 0;
+  }
+
+  .footprint-header {
+    flex-direction: column;
+  }
+
+  .right {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .left h1 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,54 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FULL WIDTH SECTION */
+.zetwerk-container {
+  width: 100%;
+  text-align: center;
+  padding: 80px 0;   /* ✅ only top/bottom */
+  background: #f3f4f6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0a1a44;
+}
+
+/* SUBTITLE */
+.subtitle {
+  max-width: 850px;
+  margin: 20px auto 40px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* IMAGE */
+.os-image {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .zetwerk-container {
+    padding: 50px 0;  /* still no side padding */
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+}

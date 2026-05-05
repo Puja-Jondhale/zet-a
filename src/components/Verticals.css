@@ -1,0 +1,110 @@
+/* SECTION */
+.verticals {
+  width: 100%;
+  padding: 80px 0;
+  background: #f5f6f7;
+}
+
+/* CONTAINER */
+.verticals-inner {
+  width: 100%;
+}
+
+/* HEADING */
+.heading {
+  font-size: 48px;
+  font-weight: 700;
+  color: #0b1c3d;
+  margin-left: 80px;     /* 👈 match screenshot */
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;             /* 👈 IMPORTANT (cards spacing) */
+  padding: 0 80px;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+/* DARK GRADIENT (ALWAYS VISIBLE) */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.2)
+  );
+  z-index: 1;
+}
+
+/* CONTENT */
+.content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+/* TEXT */
+.text h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.text p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #ddd;
+  max-width: 260px;
+}
+
+/* ARROW BUTTON (MATCH EXACT STYLE) */
+.arrow {
+  width: 42px;
+  height: 42px;
+  background: #d7ff00;
+  color: black;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+
+  .heading {
+    margin-left: 20px;
+    font-size: 26px;
+  }
+}

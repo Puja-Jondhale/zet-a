@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* SECTION */
+.leadership {
+  width: 100%;
+  background: #f5f6f8;
+  padding: 80px 0;
+}
+
+/* HEADER */
+.leadership-header {
+  margin-left: 80px;
+  margin-bottom: 60px;
+}
+
+.leadership-header p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #9aa0a6;
+}
+
+.leadership-header h1 {
+  font-size: 48px;
+  font-weight: 400;
+  color: #0f172a;
+  margin-top: 10px;
+}
+
+/* GRID → 2 ROWS × 5 COLUMNS */
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);   /* 👈 5 columns */
+  gap: 60px 20px;
+  padding: 0 80px;
+}
+
+/* CARD */
+.leadership-card {
+  text-align: center;
+}
+
+/* IMAGE */
+.leadership-avatar {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.leadership-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: 0.3s;
+}
+
+/* LINKEDIN ICON */
+.linkedin {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  background: white;
+  color: #0a66c2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  transform: scale(0.7);
+  transition: 0.3s;
+}
+
+/* ALWAYS VISIBLE */
+.linkedin.always {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* HOVER */
+.leadership-avatar:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.05);
+}
+
+.leadership-avatar:hover .linkedin {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* TEXT */
+.leadership-card h3 {
+  font-size: 15px;
+  margin-top: 15px;
+  color: #0f172a;
+}
+
+.leadership-card p {
+  font-size: 12.5px;
+  color: #6b7280;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .leadership-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .leadership-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 20px;
+  }
+
+  .leadership-header {
+    margin-left: 20px;
+  }
+
+  .leadership-header h1 {
+    font-size: 32px;
+  }
+}
