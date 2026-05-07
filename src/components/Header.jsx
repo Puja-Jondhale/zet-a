@@ -34,12 +34,12 @@ const Header = () => {
               {activeMenu === "industries" && (
                 <div className="dropdown">
                   <Link to="/electronics">Electronics</Link>
-                  <p>Aerospace and defence</p>
-                  <p>Energy transition</p>
-                  <p>Capital Goods</p>
-                  <p>Product and technology</p>
-                  <p>Commodities</p>
-                  <p>Precision Manufacturing</p>
+                  <Link to="/AerospaceandDefence">Aerospace and defence</Link>
+                  <Link to="/Energytransition">Energy transition</Link>
+                  <Link to="/capitalgoods">Capital Goods</Link>
+                  <Link to="/productand technology">Product and technology</Link>
+                  <Link to="/commodities">Commodities</Link>
+                  <Link to="/precisionmanufacturing">Precision Manufacturing</Link>
                 </div>
               )}
             </li>

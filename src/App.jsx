@@ -16,7 +16,8 @@ import Leadership from "./components/Leadership";
 import InvestorsSection from "./components/InvestorsSection";
 import Footer from "./components/Footer";
 import Electronics from "./components/Electronics";
-
+import AerospaceandDefence from "./components/AerospaceandDefence";
+import Energytransition from "./components/Energytransition";
 import "./App.css";
 
 /* HOME PAGE */
@@ -47,6 +48,8 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/electronics" element={<Electronics />} />
+        <Route path="/aerospaceandDefence" element={<AerospaceandDefence/>}/>
+        <Route path="/Energytransition" element={<Energytransition/>}/>
       </Routes>
 
       <Footer />

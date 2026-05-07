@@ -45,12 +45,14 @@
   font-size: 46px;
   font-weight: 400;
   line-height: 1.2;
+  text-align: left;
 }
 
 .hero-content p {
   margin-top: 25px;
   font-size: 16px;
   color: #e5e7eb;
+  text-align: left;
 }
 
 .hero-btn {
@@ -60,6 +62,7 @@
   padding: 14px 22px;
   font-weight: 600;
   cursor: pointer;
+  text-align: left;
 }
 
 /* ================= GLOBAL ================= */
@@ -106,6 +109,7 @@ section {
   font-size: 13px;
   font-weight: 700;
   color: #0a1f44;
+  text-align: left;
 }
 
 .tabs span {
@@ -154,6 +158,7 @@ section {
   font-size: 16px;
   color: #555;
   line-height: 1.7;
+  text-align: left;
 }
 
 @media (max-width: 768px) {
@@ -179,6 +184,7 @@ section {
   font-weight: 500;
   line-height: 1.4;
   color: #0a1f44;
+  text-align: left;
 }
 
 .content p {
@@ -186,6 +192,7 @@ section {
   font-size: 15px;
   line-height: 1.8;
   color: #5f6c7b;
+  text-align: left;
 }
 
 /* TRUSTED */
@@ -197,6 +204,7 @@ section {
   font-size: 38px;
   font-weight: 800;
   color: #0a1f44;
+  text-align: left;
 }
 
 /* MOBILE */
@@ -232,6 +240,7 @@ section {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 28px;
+  text-align: left;
 }
 
 /* CARD */
@@ -318,6 +327,7 @@ section {
   margin-bottom: 40px;
   letter-spacing: 0.5px;
   color: white;
+  text-align: left;
 }
 
 /* GRID */
@@ -325,6 +335,7 @@ section {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 35px 60px;
+  text-align: left;
 }
 
 /* ITEM */
@@ -349,6 +360,7 @@ section {
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 6px;
+  text-align: left;
 }
 
 /* TEXT */
@@ -356,6 +368,7 @@ section {
   font-size: 14px;
   line-height: 1.6;
   color: #c7d2fe;
+  text-align: left;
 }
 
 /* RIGHT */
@@ -363,6 +376,7 @@ section {
   flex: 1;
   display: flex;
   justify-content: center;
+  text-align: left;
 }
 
 /* IMAGE */
@@ -423,6 +437,7 @@ section {
   font-weight: 700;
   color: #0a1f44;
   margin-bottom: 40px;
+  text-align: left;
 }
 
 /* Layout */
@@ -430,13 +445,14 @@ section {
   display: flex;
   justify-content: space-between;
   gap: 80px;
+  text-align: left;
 }
 
 /* LEFT FLOW */
 .left-flow {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: left;
 }
 
 .step {
@@ -469,6 +485,7 @@ section {
   font-size: 16px;
   color: #0a1f44;
   margin-bottom: 15px;
+  text-align: left;
 }
 
 /* Cards */
@@ -498,6 +515,7 @@ section {
   color: #666;
   margin-top: 30px;
   max-width: 800px;
+  text-align: left;
 }
 
 /* ✅ NEW UNIQUE CLASS */
@@ -505,7 +523,7 @@ section {
   display: flex;
   justify-content: space-between;
   gap: 80px;
-  align-items: flex-start;
+  align-items: left;
 }
 
 /* FIX IMAGE VISIBILITY */
@@ -529,6 +547,7 @@ section {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
+  text-align: left;
 }
 
 /* CARD */
@@ -556,7 +575,7 @@ section {
   color: #fff;
   font-size: 20px;
   font-weight: 600;
-  text-align: center;
+  text-align: left;
   width: 80%;
   z-index: 2;
 }
@@ -594,11 +613,13 @@ section {
 .card-content h3 {
   font-size: 20px;
   margin-bottom: 10px;
+  text-align: left;
 }
 
 .card-content p {
   font-size: 14px;
   line-height: 1.6;
+  text-align: left;
 }
 
 /* ICON */
@@ -668,6 +689,7 @@ section {
   font-weight: 500;
   margin-bottom: 60px;
   color: white;
+  text-align: left;
   
 }
 
@@ -706,6 +728,7 @@ section {
   font-weight: 600;
   margin-bottom: 15px;
   line-height: 1.4;
+  text-align: left;
 }
 
 /* TEXT */
@@ -713,6 +736,7 @@ section {
   font-size: 15px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.85);
+  text-align: left;
 }
 
 @media (max-width: 768px) {
@@ -723,6 +747,7 @@ section {
 
   .section-g h2 {
     font-size: 26px;
+    text-align: left;
   }
 
   .section-g-item {
@@ -786,6 +811,7 @@ section {
   font-weight: 400;
   color: #1b2a6b; /* dark blue */
   font-family: serif;
+  text-align: left;
 }
 
 /* RIGHT LOGOS */
@@ -825,6 +851,7 @@ section {
 
   .section-h-left h2 {
     font-size: 24px;
+    text-align: left;
   }
 
   .section-h-right {
@@ -852,17 +879,20 @@ section {
   font-weight: 500;
   line-height: 1.1;
   margin-bottom: 20px;
+  text-align: left;
 }
 
 .desc {
   font-size: 18px;
   margin-bottom: 25px;
+  text-align: left;
 }
 
 /* BULLET EXACT */
 .custom-list {
   list-style: none;
   padding: 0;
+  text-align: left;
 }
 
 .custom-list li {
@@ -870,6 +900,7 @@ section {
   padding-left: 25px;
   margin-bottom: 12px;
   color: white;
+  text-align: left;
 }
 
 .custom-list li::before {
@@ -881,6 +912,7 @@ section {
   height: 10px;
   border: 2px solid #fff;
   border-radius: 50%;
+  text-align: left;
 }
 
 /* RIGHT */
@@ -888,6 +920,7 @@ section {
   color: #d6ff00;
   font-size: 38px;
   margin-bottom: 30px;
+  text-align: left;
 }
 
 /* FORM */
@@ -906,6 +939,7 @@ section {
 .field label {
   margin-bottom: 5px;
   font-size: 14px;
+  text-align: left;
 }
 
 .field input,
@@ -913,6 +947,7 @@ section {
   background: #e3e3e3;
   border: none;
   padding: 12px;
+  text-align: left;
 }
 
 /* FILE BOX */
@@ -927,6 +962,7 @@ section {
   border: 1px solid #aaa;
   padding: 10px;
   margin-top: 10px;
+  text-align: left;
 }
 
 .file-input button {
@@ -939,6 +975,7 @@ section {
 .consent-text {
   font-size: 14px;
   margin: 15px 0;
+  text-align: left;
 }
 
 /* CHECKBOX */
@@ -946,6 +983,7 @@ section {
   display: flex;
   gap: 10px;
   margin: 10px 0;
+  text-align: left;
 }
 
 /* CAPTCHA EXACT STYLE */
@@ -955,6 +993,7 @@ section {
   margin: 20px 0;
   width: 300px;
 }
+
 
 .captcha-left {
   background: #2b6fd6;
@@ -977,6 +1016,7 @@ section {
   border: none;
   font-weight: 600;
   cursor: pointer;
+  text-align: left;
 }
 
 /* RESPONSIVE */
@@ -995,6 +1035,7 @@ section {
   .section-i-left h2,
   .section-i-left h3 {
     font-size: 26px;
+    text-align: left;
   }
 
   .section-i-right h2 {
